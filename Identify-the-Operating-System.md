@@ -8,3 +8,4 @@ CentOS 8
 command : cat /etc/os-release
 
 # This command is used to find the Operating system installed in this student-node
+# This answer is saved in this file /home/bob/host-os
